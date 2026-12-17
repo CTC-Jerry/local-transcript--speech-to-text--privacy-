@@ -281,8 +281,8 @@
     </div>
     <div class="step">
       <div class="step-num">2</div>
-      <h3>Choose a save file</h3>
-      <p>Pick a text file on your computer. The transcript will be written there in real time.</p>
+      <h3>Choose a save file (optional)</h3>
+      <p>Pick a text file on your computer and the transcript is written there in real time, or skip it and copy or download the text afterwards.</p>
     </div>
     <div class="step">
       <div class="step-num">3</div>
@@ -306,7 +306,7 @@
       <div class="feature-icon">📴</div>
       <div class="feature-text">
         <h3>Fully offline</h3>
-        <p>The Whisper AI model ships inside the extension. No internet required after install.</p>
+        <p>The Whisper AI model ships inside the extension. No internet required after install (only the optional High Accuracy model is a one-time download).</p>
       </div>
     </div>
     <div class="feature">
@@ -350,7 +350,7 @@
 <!-- PRIVACY POLICY -->
 <section class="policy-section" id="privacy-policy">
   <h2>Privacy Policy</h2>
-  <p><em>Last updated: October 2026</em></p>
+  <p><em>Last updated: December 2026</em></p>
 
   <h3>Overview</h3>
   <p>Local Transcript (Speech-to-Text) is a Chrome extension that transcribes audio from browser tabs using on-device speech recognition. This policy explains what data the extension accesses, how it is used, and what is never collected.</p>
@@ -359,7 +359,7 @@
   <p>Local Transcript does not collect, transmit, or store any personal data. Specifically:</p>
   <ul>
     <li>Audio captured from your browser tabs is processed locally and immediately discarded. It is never recorded to disk or sent anywhere.</li>
-    <li>Transcripts are written directly to a file you choose on your own computer. They are never uploaded to any server.</li>
+    <li>Transcripts are shown in the side panel and, if you turn on saving, written to a file you choose on your own computer. The most recent transcript is also kept in the extension's own storage on your computer, so it is still there after you stop. Transcripts are never uploaded to any server.</li>
     <li>No analytics, crash reports, or usage telemetry are sent.</li>
     <li>No account or login is required. The extension has no back-end service.</li>
   </ul>
@@ -375,8 +375,12 @@
     <li><strong>alarms</strong> — periodically checks whether the AI model should be unloaded from memory after a period of inactivity.</li>
   </ul>
 
+  <h3>Network use</h3>
+  <p>The standard speech model is built into the extension, so transcription works fully offline.</p>
+  <p>If you choose to download the optional High Accuracy model from the extension's Settings page, the extension downloads the model files from a public model-hosting website and stores them on your computer. This is the only network request the extension itself makes. Nothing about you, your audio, or your transcripts is sent; as with any download, the website receives standard request information such as your IP address.</p>
+
   <h3>Third-party services</h3>
-  <p>The extension uses the open-source Whisper model (whisper-base.en) by OpenAI, bundled inside the extension package. The model runs entirely on your device. No data is sent to OpenAI or any other third party.</p>
+  <p>The extension uses the open-source Whisper speech models by OpenAI: whisper-base.en, bundled inside the extension package, and optionally whisper-small.en (the High Accuracy model). The models run entirely on your device. No data is sent to OpenAI or any other third party.</p>
 
   <h3>Changes to this policy</h3>
   <p>If this policy changes, the updated version will be published at this URL. Significant changes will also be noted in the extension's Chrome Web Store changelog.</p>
